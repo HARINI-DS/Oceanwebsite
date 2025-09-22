@@ -1,0 +1,3 @@
+[submodule "frontend/ocean-ui"]
+	path = frontend/ocean-ui
+	url = https://github.com/HARINI-DS/ocean-ui.git
