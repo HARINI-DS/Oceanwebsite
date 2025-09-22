@@ -1,0 +1,12 @@
+flask
+flask-sqlalchemy
+flask-cors
+flask-jwt-extended
+requests
+tweepy
+beautifulsoup4
+feedparser
+textblob
+langdetect
+schedule
+threading
